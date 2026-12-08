@@ -8,7 +8,6 @@
 | 最终名次 | **第 1 名 / 35 支队伍**（私榜） |
 | 私榜 AUC | **0.93710**（第 2 名 0.93652） |
 | 本地 10 折重复验证 OOF | **0.94102** |
-| 计分提交 | 2026-11-08，4 模型秩加权集成 |
 
 最终私榜见 [outputs/final_leaderboard.csv](outputs/final_leaderboard.csv)，全部 13 次提交的公榜/私榜分数见
 [outputs/submission_history.csv](outputs/submission_history.csv)。
